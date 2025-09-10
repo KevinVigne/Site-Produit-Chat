@@ -1,0 +1,113 @@
+/* Ajout des Polices d'écriture des pages*/
+@font-face {
+    font-family: 'Catto Puroo';
+    src: url('../font/Catto\ Puroo\ -\ display.ttf');
+    font-family: 'Jungle Kid';
+    src: url('../font/Jungle\ Kid.otf');
+}
+/*Stockage des couleurs des pages*/
+:root{
+    --text-color--: #00444F;
+    --button-color--: #38B299;
+    --card-bg--: #FFF9ED;
+    --card-weight-color--: #FFD047;
+    --bg-color--:#00444f;
+    /*Ajout d'une variable de bg-color en plus claire pour la page mention légale*/
+    --light-bg-color:#30a4b6b7;
+    --nav-footer-text--:white;
+    --logo-color--:#80BA27;
+
+}
+
+*{
+    margin:0 auto;
+    padding: 0;
+    box-sizing: border-box;
+    vertical-align: baseline;
+
+}
+
+.font-title{
+    font-family: 'Jungle Kid';
+    color: var(--text-color--);
+}
+.font-text{
+    font-family: 'Catto Puroo';
+    color: var(--text-color--);
+}
+/* Exemple d'application de couleur avec :root
+body{
+    background: var(--nomdelacouleur--);
+} */
+
+/*Création de classe , Pas d'appel de balise  exemple : body{ background-color : red}*/
+
+
+.main{
+    background-color: var(--light-bg-color);
+}
+
+.footer{
+    background-color: var(--bg-color--);
+    height: 75px;
+}
+.footer-list{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-around;
+    align-content: center;
+}
+.footer-text{
+    color: var(--nav-footer-text--);
+    text-decoration: none;
+    
+}
+.footer-text:hover{
+    background-color: var(--button-color--);
+}
+.navigation{
+    position: relative;
+    width: 1000px;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #00444F;
+    color: #FFF9ED;
+     border: ridge gold;
+   border-radius: 20px;
+}
+.navigation ul{
+    position: relative;
+    display: flex;
+    width: 100%;
+}
+
+.navigation ul li {
+    position: relative;
+    list-style: none;
+    width: 100%;
+    height: 70px;
+    z-index: 1;
+
+}
+.navigation ul li a{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+    font-weight: 500;
+    color: aliceblue;
+    white-space: nowrap;
+}
+.navigation ul li a .icon{
+    position: relative;
+    display: block;
+    font-size: 1.5em;
+    line-height: 75px;
+    transition: 0.5s;
+    color: #FFF9ED;
+}
